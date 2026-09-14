@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adlina Khairina — Front End Developer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS (compiled ahead of time, not loaded from a CDN, so this works fully offline) -->
+<style id="tailwind-compiled">*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Inter,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.\!visible{visibility:visible!important}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.bottom-6{bottom:1.5rem}.bottom-7{bottom:1.75rem}.bottom-\[2px\]{bottom:2px}.left-0{left:0}.left-1\/2{left:50%}.right-0{right:0}.right-4{right:1rem}.right-6{right:1.5rem}.top-0{top:0}.top-\[14px\]{top:14px}.-z-10{z-index:-10}.z-0{z-index:0}.z-10{z-index:10}.z-50{z-index:50}.z-\[150\]{z-index:150}.z-\[200\]{z-index:200}.z-\[250\]{z-index:250}.mb-0\.5{margin-bottom:.125rem}.mb-1{margin-bottom:.25rem}.mb-10{margin-bottom:2.5rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-5{margin-bottom:1.25rem}.mb-7{margin-bottom:1.75rem}.mb-\[10px\]{margin-bottom:10px}.mb-\[14px\]{margin-bottom:14px}.mb-\[22px\]{margin-bottom:22px}.mb-\[30px\]{margin-bottom:30px}.ml-2{margin-left:.5rem}.mt-1{margin-top:.25rem}.mt-auto{margin-top:auto}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-11{height:2.75rem}.h-2{height:.5rem}.h-4{height:1rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-\[13px\]{height:13px}.h-\[15px\]{height:15px}.h-\[18px\]{height:18px}.h-\[22px\]{height:22px}.h-\[3px\]{height:3px}.h-\[46px\]{height:46px}.h-\[7px\]{height:7px}.h-px{height:1px}.h-screen{height:100vh}.min-h-screen{min-height:100vh}.w-0{width:0}.w-11{width:2.75rem}.w-2{width:.5rem}.w-4{width:1rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-\[13px\]{width:13px}.w-\[15px\]{width:15px}.w-\[18px\]{width:18px}.w-\[22px\]{width:22px}.w-\[264px\]{width:264px}.w-\[2px\]{width:2px}.w-\[46px\]{width:46px}.w-\[7px\]{width:7px}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.w-max{width:-moz-max-content;width:max-content}.max-w-\[12ch\]{max-width:12ch}.max-w-\[40ch\]{max-width:40ch}.max-w-\[54ch\]{max-width:54ch}.max-w-\[880px\]{max-width:880px}.flex-1{flex:1 1 0%}.flex-shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.origin-left{transform-origin:left}.-translate-x-1\/2{--tw-translate-x:-50%}.-translate-x-1\/2,.translate-y-0{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-0{--tw-translate-y:0px}.translate-y-2{--tw-translate-y:0.5rem}.translate-y-2,.translate-y-4{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-4{--tw-translate-y:1rem}.scale-100{--tw-scale-x:1;--tw-scale-y:1}.scale-100,.scale-90{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-90{--tw-scale-x:.9;--tw-scale-y:.9}.scale-x-0{--tw-scale-x:0}.scale-x-0,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes blink{50%{opacity:0}}.animate-blink{animation:blink 1s step-end infinite}@keyframes pulseDot{0%{box-shadow:0 0 0 0 rgba(14,124,102,.45)}70%{box-shadow:0 0 0 6px rgba(14,124,102,0)}to{box-shadow:0 0 0 0 rgba(14,124,102,0)}}.animate-pulseDot{animation:pulseDot 2s infinite}@keyframes underlineIn{0%{transform:scaleX(0)}to{transform:scaleX(1)}}.animate-underlineIn{animation:underlineIn .5s ease .6s forwards}.resize{resize:both}.scroll-mt-6{scroll-margin-top:1.5rem}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-10{gap:2.5rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-6{gap:1.5rem}.gap-7{gap:1.75rem}.gap-\[10px\]{gap:10px}.gap-\[18px\]{gap:18px}.gap-\[2px\]{gap:2px}.gap-\[6px\]{gap:6px}.gap-\[7px\]{gap:7px}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-\[10px\]{border-radius:10px}.rounded-\[14px\]{border-radius:14px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-y{border-top-width:1px}.border-b,.border-y{border-bottom-width:1px}.border-l-2{border-left-width:2px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-\[var\(--border\)\]{border-color:var(--border)}.border-\[var\(--teal\)\]{border-color:var(--teal)}.bg-\[var\(--amber\)\]{background-color:var(--amber)}.bg-\[var\(--amber-soft\)\]{background-color:var(--amber-soft)}.bg-\[var\(--bg\)\]{background-color:var(--bg)}.bg-\[var\(--border\)\]{background-color:var(--border)}.bg-\[var\(--ink\)\]{background-color:var(--ink)}.bg-\[var\(--surface\)\]{background-color:var(--surface)}.bg-\[var\(--surface-2\)\]{background-color:var(--surface-2)}.bg-\[var\(--teal\)\]{background-color:var(--teal)}.bg-\[radial-gradient\(var\(--border\)_1px\2c transparent_1px\)\]{background-image:radial-gradient(var(--border) 1px,transparent 1px)}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-\[var\(--teal\)\]{--tw-gradient-from:var(--teal) var(--tw-gradient-from-position);--tw-gradient-to:hsla(0,0%,100%,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-\[var\(--amber\)\]{--tw-gradient-to:var(--amber) var(--tw-gradient-to-position)}.object-cover{-o-object-fit:cover;object-fit:cover}.p-\[18px\]{padding:18px}.p-\[22px_22px_32px\]{padding:22px 22px 32px}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-\[10px\]{padding-left:10px;padding-right:10px}.px-\[13px\]{padding-left:13px;padding-right:13px}.px-\[14px\]{padding-left:14px;padding-right:14px}.px-\[18px\]{padding-left:18px;padding-right:18px}.px-\[22px\]{padding-left:22px;padding-right:22px}.px-\[9px\]{padding-left:9px;padding-right:9px}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-9{padding-top:2.25rem;padding-bottom:2.25rem}.py-\[10px\]{padding-top:10px;padding-bottom:10px}.py-\[11px\]{padding-top:11px;padding-bottom:11px}.py-\[14px\]{padding-top:14px;padding-bottom:14px}.py-\[22px\]{padding-top:22px;padding-bottom:22px}.py-\[7px\]{padding-top:7px;padding-bottom:7px}.pb-16{padding-bottom:4rem}.pb-24{padding-bottom:6rem}.pb-9{padding-bottom:2.25rem}.pl-4{padding-left:1rem}.pl-\[14px\]{padding-left:14px}.pl-\[2px\]{padding-left:2px}.pt-\[26px\]{padding-top:26px}.pt-\[3px\]{padding-top:3px}.font-display{font-family:Space Grotesk,sans-serif}.font-mono{font-family:JetBrains Mono,monospace}.font-sans{font-family:Inter,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10\.5px\]{font-size:10.5px}.text-\[11\.5px\]{font-size:11.5px}.text-\[11px\]{font-size:11px}.text-\[12\.5px\]{font-size:12.5px}.text-\[12\.8px\]{font-size:12.8px}.text-\[13\.5px\]{font-size:13.5px}.text-\[13px\]{font-size:13px}.text-\[14\.5px\]{font-size:14.5px}.text-\[16\.5px\]{font-size:16.5px}.text-\[32px\]{font-size:32px}.text-\[34px\]{font-size:34px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-\[1\.12\]{line-height:1.12}.leading-\[1\.9\]{line-height:1.9}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-\[0\.12em\]{letter-spacing:.12em}.tracking-\[0\.14em\]{letter-spacing:.14em}.tracking-\[0\.1em\]{letter-spacing:.1em}.text-\[\#7C8983\]{--tw-text-opacity:1;color:rgb(124 137 131/var(--tw-text-opacity,1))}.text-\[\#8A5A15\]{--tw-text-opacity:1;color:rgb(138 90 21/var(--tw-text-opacity,1))}.text-\[\#8FD9C4\]{--tw-text-opacity:1;color:rgb(143 217 196/var(--tw-text-opacity,1))}.text-\[\#9fb0a8\]{--tw-text-opacity:1;color:rgb(159 176 168/var(--tw-text-opacity,1))}.text-\[\#E8EDE9\]{--tw-text-opacity:1;color:rgb(232 237 233/var(--tw-text-opacity,1))}.text-\[\#F3C382\]{--tw-text-opacity:1;color:rgb(243 195 130/var(--tw-text-opacity,1))}.text-\[var\(--bg\)\]{color:var(--bg)}.text-\[var\(--ink\)\]{color:var(--ink)}.text-\[var\(--ink-soft\)\]{color:var(--ink-soft)}.text-\[var\(--teal\)\]{color:var(--teal)}.text-\[var\(--teal-deep\)\]{color:var(--teal-deep)}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-100{opacity:1}.shadow-\[var\(--shadow-md\)\]{--tw-shadow-color:var(--shadow-md);--tw-shadow:var(--tw-shadow-colored)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-\[top\2c height\]{transition-property:top,height;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-\[width\]{transition-property:width;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-100{transition-duration:.1s}.duration-300{transition-duration:.3s}.ease-\[cubic-bezier\(\.4\2c 0\2c \.2\2c 1\)\]{transition-timing-function:cubic-bezier(.4,0,.2,1)}.ease-out{transition-timing-function:cubic-bezier(0,0,.2,1)}.\[animation-delay\:160ms\]{animation-delay:.16s}.\[animation-delay\:270ms\]{animation-delay:.27s}.\[animation-delay\:380ms\]{animation-delay:.38s}.\[animation-delay\:490ms\]{animation-delay:.49s}.\[animation-delay\:50ms\]{animation-delay:50ms}.\[animation\:\.\.\.\]{animation:...}.\[animation\:heroIn_\.7s_cubic-bezier\(\.2\2c \.8\2c \.2\2c 1\)_forwards\]{animation:heroIn .7s cubic-bezier(.2,.8,.2,1) forwards}.\[background-position\:-6px_-6px\]{background-position:-6px -6px}.\[background-size\:26px_26px\]{background-size:26px 26px}.\[mask-image\:linear-gradient\(to_right\2c transparent\2c black_8\%\2c black_92\%\2c transparent\)\]{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.\[scrollbar-width\:none\]{scrollbar-width:none}.selection\:bg-\[var\(--teal\)\] ::-moz-selection{background-color:var(--teal)}.selection\:bg-\[var\(--teal\)\] ::selection{background-color:var(--teal)}.selection\:text-white ::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white ::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:bg-\[var\(--teal\)\]::-moz-selection{background-color:var(--teal)}.selection\:bg-\[var\(--teal\)\]::selection{background-color:var(--teal)}.selection\:text-white::-moz-selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.before\:absolute:before{content:var(--tw-content);position:absolute}.before\:left-0:before{content:var(--tw-content);left:0}.before\:top-\[7px\]:before{content:var(--tw-content);top:7px}.before\:top-\[8px\]:before{content:var(--tw-content);top:8px}.before\:h-1:before{content:var(--tw-content);height:.25rem}.before\:h-\[5px\]:before{content:var(--tw-content);height:5px}.before\:w-1:before{content:var(--tw-content);width:.25rem}.before\:w-\[5px\]:before{content:var(--tw-content);width:5px}.before\:rounded-full:before{content:var(--tw-content);border-radius:9999px}.before\:bg-\[var\(--amber\)\]:before{content:var(--tw-content);background-color:var(--amber)}.before\:bg-\[var\(--teal\)\]:before{content:var(--tw-content);background-color:var(--teal)}.before\:content-\[\'\'\]:before{--tw-content:"";content:var(--tw-content)}.hover\:-translate-y-0\.5:hover{--tw-translate-y:-0.125rem}.hover\:-translate-y-0\.5:hover,.hover\:-translate-y-1:hover{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem}.hover\:-translate-y-\[3px\]:hover{--tw-translate-y:-3px}.hover\:-translate-y-\[3px\]:hover,.hover\:rotate-\[14deg\]:hover{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:rotate-\[14deg\]:hover{--tw-rotate:14deg}.hover\:scale-105:hover{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:border-\[var\(--teal\)\]:hover{border-color:var(--teal)}.hover\:bg-\[var\(--surface-2\)\]:hover{background-color:var(--surface-2)}.hover\:bg-\[var\(--teal-deep\)\]:hover{background-color:var(--teal-deep)}.hover\:bg-white\/5:hover{background-color:hsla(0,0%,100%,.05)}.hover\:text-\[var\(--teal-deep\)\]:hover{color:var(--teal-deep)}.hover\:opacity-100:hover{opacity:1}.hover\:shadow-\[0_8px_20px_-8px_var\(--teal\)\]:hover{--tw-shadow:0 8px 20px -8px var(--teal);--tw-shadow-colored:0 8px 20px -8px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.hover\:shadow-\[var\(--shadow-sm\)\]:hover{--tw-shadow-color:var(--shadow-sm);--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.md\:mb-20{margin-bottom:5rem}.md\:mb-24{margin-bottom:6rem}.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.md\:grid-cols-\[108px_1fr\]{grid-template-columns:108px 1fr}.md\:gap-\[22px\]{gap:22px}.md\:px-14{padding-left:3.5rem;padding-right:3.5rem}.md\:py-16{padding-top:4rem;padding-bottom:4rem}.md\:text-\[46px\]{font-size:46px}}.\[\&\:\:-webkit-scrollbar\]\:hidden::-webkit-scrollbar{display:none}</style>
+
+<style>
+  /* ---------- CSS3 custom properties: design tokens + theme swap ---------- */
+  /* Tailwind utilities below reference these via arbitrary values, e.g. bg-[var(--surface)] */
+  :root {
+    --bg: #F5F7F5;
+    --surface: #FFFFFF;
+    --surface-2: #EEF2EF;
+    --ink: #16211D;
+    --ink-soft: #4B5750;
+    --border: #DCE3DD;
+    --teal: #0E7C66;
+    --teal-deep: #0A5F4F;
+    --amber: #E3A23C;
+    --amber-soft: #FBEBD3;
+    --shadow-sm: 0 1px 2px rgba(22,33,29,0.04);
+    --shadow-md: 0 10px 30px -12px rgba(22,33,29,0.18);
+    --shadow-glow: 0 0 0 1px rgba(14,124,102,0.12), 0 14px 34px -14px rgba(14,124,102,0.28);
+  }
+  html[data-theme="dark"] {
+    --bg: #10161A;
+    --surface: #171F23;
+    --surface-2: #1E2A28;
+    --ink: #E7EDE9;
+    --ink-soft: #93A39A;
+    --border: #283530;
+    --teal: #2FBE9E;
+    --teal-deep: #5EDCC0;
+    --amber: #F0B65A;
+    --amber-soft: #3A2E19;
+    --shadow-md: 0 14px 34px -14px rgba(0,0,0,0.55);
+    --shadow-glow: 0 0 0 1px rgba(47,190,158,0.18), 0 16px 38px -14px rgba(47,190,158,0.28);
+  }
+  html.theme-transition, html.theme-transition * {
+    transition: background-color .35s ease, color .35s ease, border-color .35s ease, box-shadow .35s ease !important;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  /* These two keyframes are referenced via Tailwind's arbitrary [animation:...] syntax
+     rather than the animate-* utility, so Tailwind's JIT scanner doesn't auto-generate
+     them from the config. Defining them by hand here guarantees they exist. */
+  @keyframes heroIn {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes chipIn {
+    from { opacity: 0; transform: translateY(8px) scale(0.94); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .ticker-track { animation: marquee 26s linear infinite; }
+  .ticker-track:hover { animation-play-state: paused; }
+  .ticker-item {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--ink-soft);
+    transition: color 0.2s ease;
+  }
+  .ticker-track:hover .ticker-item { color: var(--ink-soft); }
+  .ticker-item:hover { color: var(--teal-deep) !important; }
+  .ticker-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--border); flex-shrink: 0; }
+
+  .release-item { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+  .release-item.in-view { opacity: 1; transform: translateY(0); }
+
+  /* A handful of things Tailwind utilities can't express on their own */
+  .chip { opacity: 0; }
+  .token-group.in-view .chip { animation: chipIn .45s ease forwards; }
+  .story-card { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease, box-shadow .3s ease, border-color .3s ease; }
+  .story-card.in-view { opacity: 1; transform: translateY(0); }
+  .story-card:hover { box-shadow: var(--shadow-glow); border-color: var(--teal); }
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in-view { opacity: 1; transform: translateY(0); }
+  .spotlight {
+    background: radial-gradient(220px circle at var(--mx,50%) var(--my,50%), color-mix(in srgb, var(--teal) 14%, transparent), transparent 70%);
+  }
+  .btn::before {
+    content: ''; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255,255,255,0.25), transparent);
+    transform: skewX(-20deg); transition: left .6s ease;
+  }
+  .btn:hover::before { left: 130%; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .stagger { opacity: 1 !important; }
+    .chip { opacity: 1 !important; }
+  }
+</style>
+</head>
+
+<body class="bg-[var(--bg)] text-[var(--ink)] font-sans leading-relaxed antialiased selection:bg-[var(--teal)] selection:text-white
+             bg-[radial-gradient(var(--border)_1px,transparent_1px)] [background-size:26px_26px] [background-position:-6px_-6px]
+             transition-colors duration-300">
+
+<!-- Scroll progress -->
+<div id="scrollProgress" class="fixed top-0 left-0 h-[3px] w-0 z-[200] bg-gradient-to-r from-[var(--teal)] to-[var(--amber)] transition-[width] duration-100 ease-out"></div>
+
+<!-- Toast -->
+<div id="toast" class="fixed bottom-7 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none z-[250]
+            bg-[var(--ink)] text-[var(--bg)] font-mono text-[12.5px] px-[18px] py-[10px] rounded-full shadow-[var(--shadow-md)]
+            flex items-center gap-2 transition-all duration-300">
+  <span class="text-[var(--teal-deep)]">✓</span><span id="toastText">Copied</span>
+</div>
+
+<!-- Back to top -->
+<button id="toTop" aria-label="Back to top" title="Back to top"
+  class="fixed right-6 bottom-6 w-11 h-11 rounded-full bg-[var(--ink)] text-[var(--bg)] shadow-[var(--shadow-md)]
+         flex items-center justify-center opacity-0 pointer-events-none translate-y-2 scale-90 z-[150]
+         transition-all duration-300 hover:bg-[var(--teal-deep)]">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-[18px] h-[18px]"><path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<!-- Mobile topbar -->
+<div class="md:hidden sticky top-0 z-50 bg-[var(--bg)]/90 backdrop-blur-md border-b border-[var(--border)] px-[18px] py-[14px]">
+  <div class="flex items-center justify-between mb-3">
+    <span class="text-sm font-semibold">Adlina Khairina</span>
+    <div class="flex items-center gap-2">
+      <button id="themeToggleMobile" aria-label="Toggle theme"
+        class="w-9 h-9 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-[var(--ink-soft)]
+               flex items-center justify-center transition-all hover:border-[var(--teal)] hover:text-[var(--teal-deep)] hover:rotate-[14deg]">
+        <svg class="theme-sun w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8" stroke-linecap="round"/></svg>
+        <svg class="theme-moon w-4 h-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <span class="inline-flex items-center gap-[7px] font-mono text-[11px] px-[10px] py-[7px] bg-[var(--surface-2)] border border-[var(--border)] rounded-full text-[var(--teal-deep)]">
+        <span class="w-[7px] h-[7px] rounded-full bg-[var(--teal)] animate-pulseDot"></span>Open to work
+      </span>
+    </div>
+  </div>
+  <nav class="flex gap-2 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+    <a href="#overview" class="nav-link active" data-target="overview">overview</a>
+    <a href="#skills" class="nav-link" data-target="skills">skills</a>
+    <a href="#experience" class="nav-link" data-target="experience">experience</a>
+    <a href="#projects" class="nav-link" data-target="projects">projects</a>
+    <a href="#contact" class="nav-link" data-target="contact">contact</a>
+  </nav>
+</div>
+
+<div class="flex min-h-screen">
+
+  <!-- Sidebar -->
+  <aside class="hidden md:flex w-[264px] shrink-0 bg-[var(--surface)] border-r border-[var(--border)] sticky top-0 h-screen flex-col p-[22px_22px_32px]">
+    <div class="flex items-center gap-3 mb-[30px]">
+      <img class="w-[46px] h-[46px] rounded-xl object-cover border border-[var(--border)]" src="data:image/jpeg;base64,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" alt="Adlina Khairina">
+      <div>
+        <div class="text-[14.5px] font-semibold leading-tight">Adlina Khairina</div>
+        <div class="text-[11.5px] font-mono text-[var(--ink-soft)]">Front End Developer</div>
+      </div>
+    </div>
+
+    <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[var(--ink-soft)] mb-[10px] pl-[2px]">Explorer</div>
+    <nav id="explorerNav" class="flex flex-col gap-[2px] relative">
+      <span id="navIndicator" class="absolute left-0 w-full bg-[var(--surface-2)] border-l-2 border-[var(--teal)] rounded-lg z-0 pointer-events-none transition-[top,height] duration-300 ease-[cubic-bezier(.4,0,.2,1)]"></span>
+      <a href="#overview" class="nav-link active" data-target="overview"><span class="dot"></span>Overview</a>
+      <a href="#skills" class="nav-link" data-target="skills"><span class="dot"></span>Skills</a>
+      <a href="#experience" class="nav-link" data-target="experience"><span class="dot"></span>Experience</a>
+      <a href="#projects" class="nav-link" data-target="projects"><span class="dot"></span>Projects</a>
+      <a href="#contact" class="nav-link" data-target="contact"><span class="dot"></span>Contact</a>
+    </nav>
+
+    <div class="mt-auto flex flex-col gap-[10px]">
+      <span class="inline-flex items-center gap-[7px] font-mono text-[11px] px-[10px] py-[7px] bg-[var(--surface-2)] border border-[var(--border)] rounded-full text-[var(--teal-deep)] w-fit">
+        <span class="w-[7px] h-[7px] rounded-full bg-[var(--teal)] animate-pulseDot"></span>Open to work
+      </span>
+      <div class="flex gap-2">
+        <button id="themeToggleDesktop" aria-label="Toggle theme" title="Toggle theme"
+          class="w-8 h-8 rounded-lg border border-[var(--border)] flex items-center justify-center text-[var(--ink-soft)]
+                 transition-all hover:border-[var(--teal)] hover:text-[var(--teal-deep)] hover:bg-[var(--surface-2)] hover:rotate-[14deg]">
+          <svg class="theme-sun w-[15px] h-[15px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8" stroke-linecap="round"/></svg>
+          <svg class="theme-moon w-[15px] h-[15px] hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a href="mailto:adlinakhairina03@gmail.com" title="Email" aria-label="Email" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-[15px] h-[15px]"><path d="M4 4h16v16H4z" stroke-linecap="round" stroke-linejoin="round"/><path d="m4 6 8 7 8-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/adlina-khairina" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-[15px] h-[15px]"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-3.6c0-1.2 1-2.4 2.5-2.4s2.5 1.2 2.5 2.4v3.6M11.5 10.5v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://github.com/adlinakhairina" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-[15px] h-[15px]"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="flex-1 max-w-[880px] px-[22px] py-9 md:px-14 md:py-16">
+
+    <!-- Overview / Hero -->
+    <section id="overview" class="pb-24 scroll-mt-6">
+      <div class="stagger font-mono text-[11.5px] uppercase tracking-[0.14em] text-[var(--teal-deep)] mb-[14px] flex items-center gap-2 opacity-0 [animation:heroIn_.7s_cubic-bezier(.2,.8,.2,1)_forwards] [animation-delay:50ms]">
+        <span class="w-4 h-px bg-[var(--teal)]"></span>FRONT END DEVELOPER · SELANGOR, MALAYSIA
+        <span class="inline-block w-[2px] h-[13px] bg-[var(--teal)] animate-blink"></span>
+      </div>
+
+      <h1 class="stagger font-display font-bold leading-[1.12] max-w-[12ch] mb-5 text-[32px] md:text-[46px]
+                 opacity-0 [animation:heroIn_.7s_cubic-bezier(.2,.8,.2,1)_forwards] [animation-delay:160ms]">
+        Interfaces built to be
+        <span class="relative whitespace-nowrap text-[var(--teal)]">
+          actually used
+          <span class="absolute left-0 right-0 bottom-[2px] h-2 -z-10 rounded bg-[var(--teal)]/20 origin-left scale-x-0 animate-underlineIn"></span>
+        </span>, not just shipped.
+      </h1>
+
+      <p class="stagger text-[16.5px] text-[var(--ink-soft)] max-w-[54ch] mb-[30px]
+                opacity-0 [animation:heroIn_.7s_cubic-bezier(.2,.8,.2,1)_forwards] [animation-delay:270ms]">
+        I'm Adlina — a Computer Science graduate from UiTM currently working as an IT Executive at NCT PMC Sdn. Bhd.,
+        where most of my day-to-day is already front end: building the dashboards, forms, and tools that NCT Group's
+        internal teams use to get their work done. I'm looking to move into a dedicated Junior Front End Developer role.
+      </p>
+
+      <div class="stagger flex gap-3 flex-wrap mb-10 opacity-0 [animation:heroIn_.7s_cubic-bezier(.2,.8,.2,1)_forwards] [animation-delay:380ms]">
+        <a href="mailto:adlinakhairina03@gmail.com" class="btn relative overflow-hidden font-mono text-[12.5px] px-[18px] py-[11px] rounded-lg
+                   bg-[var(--ink)] text-[var(--bg)] inline-flex items-center gap-2 transition-all hover:bg-[var(--teal-deep)] hover:shadow-[0_8px_20px_-8px_var(--teal)]">Email me →</a>
+        <a href="https://github.com/adlinakhairina" target="_blank" rel="noopener"
+           class="btn relative overflow-hidden font-mono text-[12.5px] px-[18px] py-[11px] rounded-lg border border-[var(--border)] bg-[var(--surface)]
+                  inline-flex items-center gap-2 transition-all hover:border-[var(--teal)] hover:text-[var(--teal-deep)] hover:-translate-y-0.5 hover:shadow-[var(--shadow-sm)]">View GitHub</a>
+        <a href="https://www.linkedin.com/in/adlina-khairina" target="_blank" rel="noopener"
+           class="btn relative overflow-hidden font-mono text-[12.5px] px-[18px] py-[11px] rounded-lg border border-[var(--border)] bg-[var(--surface)]
+                  inline-flex items-center gap-2 transition-all hover:border-[var(--teal)] hover:text-[var(--teal-deep)] hover:-translate-y-0.5 hover:shadow-[var(--shadow-sm)]">LinkedIn</a>
+      </div>
+
+      <div class="stagger flex gap-7 flex-wrap pt-[26px] border-t border-[var(--border)]
+                  opacity-0 [animation:heroIn_.7s_cubic-bezier(.2,.8,.2,1)_forwards] [animation-delay:490ms]">
+        <div><div class="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[var(--ink-soft)] mb-1">Currently</div><div class="text-sm font-medium">IT Executive, NCT PMC Sdn. Bhd.</div></div>
+        <div><div class="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[var(--ink-soft)] mb-1">Stack</div><div class="text-sm font-medium">HTML · CSS · JS · React</div></div>
+        <div><div class="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[var(--ink-soft)] mb-1">Education</div><div class="text-sm font-medium">B.CS (Hons.), UiTM — 2026</div></div>
+      </div>
+    </section>
+
+    <!-- Tech ticker -->
+    <div class="reveal overflow-hidden border-y border-[var(--border)] py-4 mb-16 md:mb-20
+                [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+      <div class="ticker-track flex gap-10 whitespace-nowrap w-max">
+        <div class="flex gap-10 items-center">
+          <span class="ticker-item">HTML5</span><span class="ticker-dot"></span>
+          <span class="ticker-item">CSS3</span><span class="ticker-dot"></span>
+          <span class="ticker-item">JavaScript</span><span class="ticker-dot"></span>
+          <span class="ticker-item">ReactJS</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Tailwind CSS</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Bootstrap</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Blade</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Storybook</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Git</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Figma</span><span class="ticker-dot"></span>
+        </div>
+        <div class="flex gap-10 items-center" aria-hidden="true">
+          <span class="ticker-item">HTML5</span><span class="ticker-dot"></span>
+          <span class="ticker-item">CSS3</span><span class="ticker-dot"></span>
+          <span class="ticker-item">JavaScript</span><span class="ticker-dot"></span>
+          <span class="ticker-item">ReactJS</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Tailwind CSS</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Bootstrap</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Blade</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Storybook</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Git</span><span class="ticker-dot"></span>
+          <span class="ticker-item">Figma</span><span class="ticker-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stat counters -->
+    <div class="reveal grid grid-cols-2 md:grid-cols-4 gap-6 mb-16 md:mb-24">
+      <div>
+        <div class="font-display font-bold text-[34px] text-[var(--teal-deep)]"><span class="counter" data-target="5">0</span></div>
+        <div class="font-mono text-[11px] text-[var(--ink-soft)] mt-1">Modules built<br>HR KPI System</div>
+      </div>
+      <div>
+        <div class="font-display font-bold text-[34px] text-[var(--teal-deep)]"><span class="counter" data-target="4">0</span></div>
+        <div class="font-mono text-[11px] text-[var(--ink-soft)] mt-1">Modules built<br>Onboarding System</div>
+      </div>
+      <div>
+        <div class="font-display font-bold text-[34px] text-[var(--teal-deep)]"><span class="counter" data-target="3">0</span></div>
+        <div class="font-mono text-[11px] text-[var(--ink-soft)] mt-1">User roles<br>designed for</div>
+      </div>
+      <div>
+        <div class="font-display font-bold text-[34px] text-[var(--teal-deep)]"><span class="counter" data-target="50">0</span></div>
+        <div class="font-mono text-[11px] text-[var(--ink-soft)] mt-1">Pages authored<br>user manual</div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <section id="skills" class="reveal pb-24 scroll-mt-6">
+      <div class="font-mono text-[11.5px] uppercase tracking-[0.14em] text-[var(--teal-deep)] mb-[14px] flex items-center gap-2">
+        <span class="w-4 h-px bg-[var(--teal)]"></span>SKILLS
+      </div>
+      <h2 class="font-display text-2xl font-semibold mb-7">What I build with</h2>
+
+      <div class="token-group mb-[22px]">
+        <div class="font-mono text-[11.5px] text-[var(--ink-soft)] mb-[10px]">// front-end</div>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">HTML5</span>
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">CSS3</span>
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">JavaScript</span>
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">ReactJS</span>
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">Bootstrap</span>
+          <span class="chip bg-[var(--surface-2)] border-2 border-[var(--teal)] text-[var(--teal-deep)] font-semibold text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">Tailwind CSS</span>
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">Blade</span>
+          <span class="chip bg-[var(--surface-2)] border border-[var(--teal)] text-[var(--teal-deep)] font-medium text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105">Storybook</span>
+        </div>
+      </div>
+
+      <div class="token-group mb-[22px]">
+        <div class="font-mono text-[11.5px] text-[var(--ink-soft)] mb-[10px]">// workflow</div>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">Figma</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">Git / GitHub</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">REST APIs</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">Responsive Design</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">Cross-Browser Testing</span>
+        </div>
+      </div>
+
+      <div class="token-group mb-[22px]">
+        <div class="font-mono text-[11.5px] text-[var(--ink-soft)] mb-[10px]">// backend &amp; data (for context, not the main event)</div>
+        <div class="flex flex-wrap gap-2">
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">PHP / Laravel</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">Python / Flask</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">MySQL</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">Java</span>
+          <span class="chip bg-[var(--surface)] border border-[var(--border)] text-[13px] px-[13px] py-[7px] rounded-full transition-transform hover:-translate-y-[3px] hover:scale-105 hover:border-[var(--teal)]">C/C++</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="reveal pb-24 scroll-mt-6">
+      <div class="font-mono text-[11.5px] uppercase tracking-[0.14em] text-[var(--teal-deep)] mb-[14px] flex items-center gap-2">
+        <span class="w-4 h-px bg-[var(--teal)]"></span>EXPERIENCE
+      </div>
+      <h2 class="font-display text-2xl font-semibold mb-7">Changelog</h2>
+
+      <div class="flex flex-col">
+        <div class="grid grid-cols-1 md:grid-cols-[108px_1fr] gap-[6px] md:gap-[22px] py-[22px] border-t border-[var(--border)]">
+          <div class="font-mono text-xs text-[var(--teal-deep)] pt-[3px]">2026.07 —<br>Present</div>
+          <div>
+            <div class="text-base font-semibold mb-0.5">IT Executive</div>
+            <div class="text-[13.5px] text-[var(--ink-soft)] mb-3">NCT PMC Sdn. Bhd. · Puchong, Selangor</div>
+            <ul class="flex flex-col gap-[7px]">
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Designed and built the NCT Ticketing System, centralizing IT support requests across NCT Group companies.</li>
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Built ticket submission, assignment, and status-tracking features for non-technical staff.</li>
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Iterate on the interface based on real user feedback from teams across the group.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-[108px_1fr] gap-[6px] md:gap-[22px] py-[22px] border-t border-[var(--border)]">
+          <div class="font-mono text-xs text-[var(--teal-deep)] pt-[3px]">2026.03 —<br>2026.07</div>
+          <div>
+            <div class="text-base font-semibold mb-0.5">IT Intern</div>
+            <div class="text-[13.5px] text-[var(--ink-soft)] mb-3">NCT PMC Sdn. Bhd. · Puchong, Selangor</div>
+            <ul class="flex flex-col gap-[7px]">
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Built responsive front-end interfaces for an HR KPI Management System (5 modules) using Blade, Bootstrap, HTML, CSS, and JavaScript.</li>
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Developed dashboard views for 3 user roles, connected to a Laravel/MySQL backend.</li>
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Automated a contractor workflow with Power Automate, integrating Forms, SharePoint, and Outlook.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-[108px_1fr] gap-[6px] md:gap-[22px] py-[22px] border-t border-b border-[var(--border)]">
+          <div class="font-mono text-xs text-[var(--teal-deep)] pt-[3px]">2023.09 —<br>2024.02</div>
+          <div>
+            <div class="text-base font-semibold mb-0.5">Programmer Intern</div>
+            <div class="text-[13.5px] text-[var(--ink-soft)] mb-3">Map2u Sdn. Bhd. · Nilai, Negeri Sembilan</div>
+            <ul class="flex flex-col gap-[7px]">
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Developed and enhanced ReactJS front-end components for government-related systems.</li>
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Built and documented UI components in isolation using Storybook.</li>
+              <li class="text-sm relative pl-4 before:content-[''] before:absolute before:left-0 before:top-[8px] before:w-[5px] before:h-[5px] before:rounded-full before:bg-[var(--amber)]">Authored a 50-page user manual that streamlined onboarding for new system users.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal pb-24 scroll-mt-6">
+      <div class="font-mono text-[11.5px] uppercase tracking-[0.14em] text-[var(--teal-deep)] mb-[14px] flex items-center gap-2">
+        <span class="w-4 h-px bg-[var(--teal)]"></span>PROJECTS
+      </div>
+      <h2 class="font-display text-2xl font-semibold mb-7">A few things I've shipped</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-[18px]">
+
+        <div class="story-card relative rounded-[14px] border border-[var(--border)] bg-[var(--surface)] overflow-hidden flex flex-col transition-transform duration-300 hover:-translate-y-1">
+          <div class="spotlight absolute inset-0 pointer-events-none opacity-0 hover:opacity-100 transition-opacity duration-300 z-0"></div>
+          <div class="tab-dots relative z-10 flex items-center gap-[6px] px-[14px] py-[10px] bg-[var(--surface-2)] border-b border-[var(--border)]">
+            <span class="w-2 h-2 rounded-full bg-[var(--amber)]"></span><span class="w-2 h-2 rounded-full bg-[var(--teal)]"></span><span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+            <span class="ml-2 font-mono text-[10.5px] text-[var(--ink-soft)]">systems/ticketing</span>
+          </div>
+          <div class="relative z-10 p-[18px] flex-1 flex flex-col">
+            <h3 class="text-[16.5px] font-semibold mb-2">NCT Ticketing System</h3>
+            <p class="text-[13.5px] text-[var(--ink-soft)] mb-[14px]">A centralized platform for logging, assigning, and tracking internal IT support requests across NCT Group companies — replacing manual, email-based reporting.</p>
+            <ul class="flex flex-col gap-[6px] mb-[14px]">
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Built ticket submission, assignment, and status-tracking flows</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Designed for non-technical staff using the tool daily</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Iterated on the UI from live internal feedback</li>
+            </ul>
+            <div class="flex flex-wrap gap-[6px] mt-auto">
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">HTML</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">CSS</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">JavaScript</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Laravel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-card relative rounded-[14px] border border-[var(--border)] bg-[var(--surface)] overflow-hidden flex flex-col transition-transform duration-300 hover:-translate-y-1">
+          <div class="spotlight absolute inset-0 pointer-events-none opacity-0 hover:opacity-100 transition-opacity duration-300 z-0"></div>
+          <div class="tab-dots relative z-10 flex items-center gap-[6px] px-[14px] py-[10px] bg-[var(--surface-2)] border-b border-[var(--border)]">
+            <span class="w-2 h-2 rounded-full bg-[var(--amber)]"></span><span class="w-2 h-2 rounded-full bg-[var(--teal)]"></span><span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+            <span class="ml-2 font-mono text-[10.5px] text-[var(--ink-soft)]">systems/hr-kpi</span>
+          </div>
+          <div class="relative z-10 p-[18px] flex-1 flex flex-col">
+            <h3 class="text-[16.5px] font-semibold mb-2">HR KPI Management System</h3>
+            <p class="text-[13.5px] text-[var(--ink-soft)] mb-[14px]">A web app for KPI assignment, review, submission, and reporting across three user roles — HR, managers, and employees.</p>
+            <ul class="flex flex-col gap-[6px] mb-[14px]">
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Five core modules, including a role-based dashboard</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Built with Blade, Bootstrap, HTML, CSS, and JavaScript</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Backend on Laravel MVC with MySQL</li>
+            </ul>
+            <div class="flex flex-wrap gap-[6px] mt-auto">
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Laravel</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Blade</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Bootstrap</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-card relative rounded-[14px] border border-[var(--border)] bg-[var(--surface)] overflow-hidden flex flex-col transition-transform duration-300 hover:-translate-y-1">
+          <div class="spotlight absolute inset-0 pointer-events-none opacity-0 hover:opacity-100 transition-opacity duration-300 z-0"></div>
+          <div class="tab-dots relative z-10 flex items-center gap-[6px] px-[14px] py-[10px] bg-[var(--surface-2)] border-b border-[var(--border)]">
+            <span class="w-2 h-2 rounded-full bg-[var(--amber)]"></span><span class="w-2 h-2 rounded-full bg-[var(--teal)]"></span><span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+            <span class="ml-2 font-mono text-[10.5px] text-[var(--ink-soft)]">systems/onboarding</span>
+          </div>
+          <div class="relative z-10 p-[18px] flex-1 flex flex-col">
+            <h3 class="text-[16.5px] font-semibold mb-2">Employee Onboarding System</h3>
+            <p class="text-[13.5px] text-[var(--ink-soft)] mb-[14px]">Digitized a paper-based onboarding process into four connected modules — registration, task tracking, documents, and status.</p>
+            <ul class="flex flex-col gap-[6px] mb-[14px]">
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Reduced manual admin work during new-hire onboarding</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Front-end built for clarity over cleverness</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Shipped alongside the HR KPI system</li>
+            </ul>
+            <div class="flex flex-wrap gap-[6px] mt-auto">
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Laravel</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">HTML/CSS</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-card relative rounded-[14px] border border-[var(--border)] bg-[var(--surface)] overflow-hidden flex flex-col transition-transform duration-300 hover:-translate-y-1">
+          <div class="spotlight absolute inset-0 pointer-events-none opacity-0 hover:opacity-100 transition-opacity duration-300 z-0"></div>
+          <div class="tab-dots relative z-10 flex items-center gap-[6px] px-[14px] py-[10px] bg-[var(--surface-2)] border-b border-[var(--border)]">
+            <span class="w-2 h-2 rounded-full bg-[var(--amber)]"></span><span class="w-2 h-2 rounded-full bg-[var(--teal)]"></span><span class="w-2 h-2 rounded-full bg-[var(--border)]"></span>
+            <span class="ml-2 font-mono text-[10.5px] text-[var(--ink-soft)]">projects/resume-nlp</span>
+          </div>
+          <div class="relative z-10 p-[18px] flex-1 flex flex-col">
+            <h3 class="text-[16.5px] font-semibold mb-2">Resume Screening &amp; Job Matching (FYP)</h3>
+            <p class="text-[13.5px] text-[var(--ink-soft)] mb-[14px]">Final year project: a Flask app that scores and ranks resumes against job descriptions using NLP.</p>
+            <ul class="flex flex-col gap-[6px] mb-[14px]">
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">TF-IDF + KNN for semantic similarity scoring</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">MySQL database for resume and match data</li>
+              <li class="text-[12.8px] relative pl-[14px] before:content-[''] before:absolute before:left-0 before:top-[7px] before:w-1 before:h-1 before:rounded-full before:bg-[var(--teal)]">Recruiter-facing interface to review ranked matches</li>
+            </ul>
+            <div class="flex flex-wrap gap-[6px] mt-auto">
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Flask</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">Python</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">NLP</span>
+              <span class="font-mono text-[10.5px] px-[9px] py-1 bg-[var(--amber-soft)] text-[#8A5A15] rounded-md">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal pb-16 scroll-mt-6">
+      <div class="font-mono text-[11.5px] uppercase tracking-[0.14em] text-[var(--teal-deep)] mb-[14px] flex items-center gap-2">
+        <span class="w-4 h-px bg-[var(--teal)]"></span>CONTACT
+      </div>
+      <h2 class="font-display text-2xl font-semibold mb-7">Let's talk</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-start">
+        <div class="relative bg-[var(--ink)] text-[#E8EDE9] rounded-[14px] px-6 py-[22px] font-mono text-[12.8px] leading-[1.9] overflow-x-auto">
+          <button id="copyJsonBtn" title="Copy" aria-label="Copy JSON"
+            class="absolute top-[14px] right-4 w-[22px] h-[22px] rounded-md flex items-center justify-center text-[#9fb0a8] transition-colors hover:text-[var(--teal-deep)] hover:bg-white/5">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-[13px] h-[13px]"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V5a1 1 0 0 1 1-1h11" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="text-[#7C8983]">{</span><br>
+          &nbsp;&nbsp;<span class="text-[#8FD9C4]">"name"</span><span class="text-[#7C8983]">:</span> <span class="text-[#F3C382]">"Adlina Khairina"</span><span class="text-[#7C8983]">,</span><br>
+          &nbsp;&nbsp;<span class="text-[#8FD9C4]">"role"</span><span class="text-[#7C8983]">:</span> <span class="text-[#F3C382]">"Front End Developer"</span><span class="text-[#7C8983]">,</span><br>
+          &nbsp;&nbsp;<span class="text-[#8FD9C4]">"status"</span><span class="text-[#7C8983]">:</span> <span class="text-[#F3C382]">"open to work"</span><span class="text-[#7C8983]">,</span><br>
+          &nbsp;&nbsp;<span class="text-[#8FD9C4]">"email"</span><span class="text-[#7C8983]">:</span> <span class="text-[#F3C382]">"adlinakhairina03@gmail.com"</span><span class="text-[#7C8983]">,</span><br>
+          &nbsp;&nbsp;<span class="text-[#8FD9C4]">"phone"</span><span class="text-[#7C8983]">:</span> <span class="text-[#F3C382]">"018-2557393"</span><span class="text-[#7C8983]">,</span><br>
+          &nbsp;&nbsp;<span class="text-[#8FD9C4]">"location"</span><span class="text-[#7C8983]">:</span> <span class="text-[#F3C382]">"Kapar, Selangor, MY"</span><br>
+          <span class="text-[#7C8983]">}</span>
+        </div>
+
+        <div>
+          <p class="text-[14.5px] text-[var(--ink-soft)] mb-5 max-w-[40ch]">Looking for a Junior Front End Developer to join your team? I'd love to hear from you — reply by email or connect on LinkedIn.</p>
+          <div class="flex flex-col gap-[10px]">
+            <a href="mailto:adlinakhairina03@gmail.com" class="flex items-center gap-[10px] text-sm px-[14px] py-[11px] bg-[var(--surface)] border border-[var(--border)] rounded-[10px] transition-colors hover:border-[var(--teal)] hover:text-[var(--teal-deep)]">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-4 h-4 shrink-0"><path d="M4 4h16v16H4z" stroke-linecap="round" stroke-linejoin="round"/><path d="m4 6 8 7 8-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              adlinakhairina03@gmail.com
+            </a>
+            <a href="tel:0182557393" class="flex items-center gap-[10px] text-sm px-[14px] py-[11px] bg-[var(--surface)] border border-[var(--border)] rounded-[10px] transition-colors hover:border-[var(--teal)] hover:text-[var(--teal-deep)]">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-4 h-4 shrink-0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              018-2557393
+            </a>
+            <a href="https://www.linkedin.com/in/adlina-khairina" target="_blank" rel="noopener" class="flex items-center gap-[10px] text-sm px-[14px] py-[11px] bg-[var(--surface)] border border-[var(--border)] rounded-[10px] transition-colors hover:border-[var(--teal)] hover:text-[var(--teal-deep)]">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-4 h-4 shrink-0"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10.5v6M7.5 7.5v.01M11.5 16.5v-3.6c0-1.2 1-2.4 2.5-2.4s2.5 1.2 2.5 2.4v3.6M11.5 10.5v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              linkedin.com/in/adlina-khairina
+            </a>
+            <a href="https://github.com/adlinakhairina" target="_blank" rel="noopener" class="flex items-center gap-[10px] text-sm px-[14px] py-[11px] bg-[var(--surface)] border border-[var(--border)] rounded-[10px] transition-colors hover:border-[var(--teal)] hover:text-[var(--teal-deep)]">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="w-4 h-4 shrink-0"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              github.com/adlinakhairina
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer class="px-[22px] md:px-14 py-6 pb-9 font-mono text-[11px] text-[var(--ink-soft)] border-t border-[var(--border)]">
+  © 2026 Adlina Khairina — built with HTML5, CSS3 &amp; Tailwind CSS, vanilla JS, no framework.
+</footer>
+
+<style>
+  /* Nav link + social icon shared styles (kept tiny — repeated too often for inline Tailwind to stay readable) */
+  .nav-link {
+    display: flex; align-items: center; gap: 9px;
+    font-family: 'JetBrains Mono', monospace; font-size: 13.5px; font-weight: 500;
+    color: var(--ink-soft); padding: 8px 10px; border-radius: 8px;
+    position: relative; z-index: 1;
+    transition: background .15s ease, color .15s ease;
+  }
+  .nav-link:hover { background: var(--surface-2); color: var(--ink); }
+  .nav-link.active { color: var(--teal-deep); font-weight: 600; }
+  .nav-link .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border); flex-shrink: 0; transition: background .15s ease; }
+  .nav-link.active .dot { background: var(--teal); animation: dotPop .35s ease; }
+  @keyframes dotPop { 0% { transform: scale(1); } 45% { transform: scale(1.6); } 100% { transform: scale(1); } }
+
+  /* Traffic-light tab dots light up in sequence on card hover */
+  .tab-dots span { transition: transform .2s ease; }
+  .story-card:hover .tab-dots span:nth-child(1) { transform: scale(1.35); transition-delay: 0s; }
+  .story-card:hover .tab-dots span:nth-child(2) { transform: scale(1.35); transition-delay: .08s; }
+  .story-card:hover .tab-dots span:nth-child(3) { transform: scale(1.35); transition-delay: .16s; }
+
+  /* Mobile pill nav variant */
+  @media (max-width: 767px) {
+    .nav-link { font-size: 11.5px; white-space: nowrap; border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; }
+    .nav-link .dot { display: none; }
+    .nav-link.active { background: var(--teal); border-color: var(--teal); color: #fff; }
+  }
+
+  .social-icon {
+    width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center; color: var(--ink-soft);
+    transition: all .15s ease;
+  }
+  .social-icon:hover { border-color: var(--teal); color: var(--teal-deep); background: var(--surface-2); }
+</style>
+
+<script>
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Theme toggle */
+  const root = document.documentElement;
+  const themeBtns = [document.getElementById('themeToggleMobile'), document.getElementById('themeToggleDesktop')];
+  const savedTheme = (() => { try { return localStorage.getItem('portfolio-theme'); } catch (e) { return null; } })();
+  if (savedTheme === 'dark') { root.setAttribute('data-theme', 'dark'); }
+
+  function syncThemeIcons(isDark) {
+    document.querySelectorAll('.theme-sun').forEach(el => el.classList.toggle('hidden', isDark));
+    document.querySelectorAll('.theme-moon').forEach(el => el.classList.toggle('hidden', !isDark));
+  }
+  syncThemeIcons(savedTheme === 'dark');
+
+  function toggleTheme() {
+    root.classList.add('theme-transition');
+    const isDark = root.getAttribute('data-theme') === 'dark';
+    if (isDark) { root.removeAttribute('data-theme'); } else { root.setAttribute('data-theme', 'dark'); }
+    syncThemeIcons(!isDark);
+    try { localStorage.setItem('portfolio-theme', isDark ? 'light' : 'dark'); } catch (e) {}
+    window.setTimeout(() => root.classList.remove('theme-transition'), 400);
+  }
+  themeBtns.forEach(btn => btn && btn.addEventListener('click', toggleTheme));
+
+  /* Scroll progress */
+  const scrollProgress = document.getElementById('scrollProgress');
+  function updateScrollProgress() {
+    const doc = document.documentElement;
+    const scrollTop = doc.scrollTop || document.body.scrollTop;
+    const height = doc.scrollHeight - doc.clientHeight;
+    const pct = height > 0 ? (scrollTop / height) * 100 : 0;
+    if (scrollProgress) scrollProgress.style.width = pct + '%';
+  }
+
+  /* Back to top */
+  const toTop = document.getElementById('toTop');
+  function updateToTop() {
+    if (!toTop) return;
+    const visible = window.scrollY > 500;
+    toTop.classList.toggle('opacity-0', !visible);
+    toTop.classList.toggle('opacity-100', visible);
+    toTop.classList.toggle('pointer-events-none', !visible);
+    toTop.classList.toggle('translate-y-2', !visible);
+    toTop.classList.toggle('translate-y-0', visible);
+    toTop.classList.toggle('scale-90', !visible);
+    toTop.classList.toggle('scale-100', visible);
+  }
+  toTop && toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
+
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      window.requestAnimationFrame(() => { updateScrollProgress(); updateToTop(); ticking = false; });
+      ticking = true;
+    }
+  }, { passive: true });
+  updateScrollProgress();
+  updateToTop();
+
+  /* Scroll-spy + sliding nav indicator */
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  const explorerNav = document.getElementById('explorerNav');
+  const navIndicator = document.getElementById('navIndicator');
+
+  function moveIndicatorTo(link) {
+    if (!navIndicator || !explorerNav || !link) return;
+    const navRect = explorerNav.getBoundingClientRect();
+    const linkRect = link.getBoundingClientRect();
+    navIndicator.style.top = (linkRect.top - navRect.top) + 'px';
+    navIndicator.style.height = linkRect.height + 'px';
+  }
+  function setActive(id) {
+    navLinks.forEach(link => {
+      const isActive = link.dataset.target === id;
+      link.classList.toggle('active', isActive);
+      if (isActive && link.closest('#explorerNav')) moveIndicatorTo(link);
+    });
+  }
+  const spyObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) setActive(entry.target.getAttribute('id')); });
+  }, { rootMargin: '-40% 0px -50% 0px', threshold: 0 });
+  sections.forEach(s => spyObserver.observe(s));
+
+  window.addEventListener('load', () => {
+    const activeLink = document.querySelector('#explorerNav .nav-link.active');
+    if (activeLink) moveIndicatorTo(activeLink);
+  });
+  window.addEventListener('resize', () => {
+    const activeLink = document.querySelector('#explorerNav .nav-link.active');
+    if (activeLink) moveIndicatorTo(activeLink);
+  });
+
+  /* Reveal-on-scroll */
+  const revealTargets = document.querySelectorAll('.reveal, .story-card');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in-view'); revealObserver.unobserve(entry.target); }
+    });
+  }, { threshold: 0.12 });
+  revealTargets.forEach(t => revealObserver.observe(t));
+
+  /* Animated stat counters (count up from 0 when scrolled into view) */
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target, 10) || 0;
+    if (reduceMotion) { el.textContent = target; return; }
+    const duration = 1100;
+    const start = performance.now();
+    function tick(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3); // ease-out-cubic
+      el.textContent = Math.round(eased * target);
+      if (progress < 1) requestAnimationFrame(tick);
+      else el.textContent = target;
+    }
+    requestAnimationFrame(tick);
+  }
+  const counters = document.querySelectorAll('.counter');
+  const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { animateCounter(entry.target); counterObserver.unobserve(entry.target); }
+    });
+  }, { threshold: 0.6 });
+  counters.forEach(c => counterObserver.observe(c));
+
+  document.querySelectorAll('.story-card').forEach((card, i) => {
+    card.style.transitionDelay = reduceMotion ? '0s' : (i * 0.08) + 's';
+  });
+
+  /* Skill chip stagger */
+  const tokenGroups = document.querySelectorAll('.token-group');
+  const tokenObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const chips = entry.target.querySelectorAll('.chip');
+        chips.forEach((chip, i) => { chip.style.animationDelay = reduceMotion ? '0s' : (i * 0.05) + 's'; });
+        entry.target.classList.add('in-view');
+        tokenObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.25 });
+  tokenGroups.forEach(g => tokenObserver.observe(g));
+
+  /* Spotlight cursor glow + subtle 3D tilt */
+  if (!reduceMotion) {
+    document.querySelectorAll('.story-card').forEach(card => {
+      card.style.transformStyle = 'preserve-3d';
+      card.style.willChange = 'transform';
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const mx = e.clientX - rect.left;
+        const my = e.clientY - rect.top;
+        card.style.setProperty('--mx', mx + 'px');
+        card.style.setProperty('--my', my + 'px');
+
+        const cx = mx / rect.width - 0.5;   // -0.5 .. 0.5
+        const cy = my / rect.height - 0.5;
+        const rotateY = cx * 6;   // deg
+        const rotateX = -cy * 6;  // deg
+        card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-2px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+  }
+
+  /* Magnetic pull on hero + contact buttons */
+  if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.btn').forEach(btn => {
+      const strength = 0.28;
+      btn.addEventListener('mousemove', (e) => {
+        const rect = btn.getBoundingClientRect();
+        const x = (e.clientX - rect.left - rect.width / 2) * strength;
+        const y = (e.clientY - rect.top - rect.height / 2) * strength;
+        btn.style.transform = `translate(${x}px, ${y}px)`;
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = '';
+      });
+    });
+  }
+
+  /* Copy JSON to clipboard */
+  const copyBtn = document.getElementById('copyJsonBtn');
+  const toast = document.getElementById('toast');
+  const toastText = document.getElementById('toastText');
+  function showToast(msg) {
+    if (!toast) return;
+    toastText.textContent = msg;
+    toast.classList.remove('opacity-0', 'translate-y-4');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    window.clearTimeout(showToast._t);
+    showToast._t = window.setTimeout(() => {
+      toast.classList.add('opacity-0', 'translate-y-4');
+      toast.classList.remove('opacity-100', 'translate-y-0');
+    }, 2000);
+  }
+  copyBtn && copyBtn.addEventListener('click', async () => {
+    const payload = { name: "Adlina Khairina", role: "Front End Developer", status: "open to work",
+      email: "adlinakhairina03@gmail.com", phone: "018-2557393", location: "Kapar, Selangor, MY" };
+    try { await navigator.clipboard.writeText(JSON.stringify(payload, null, 2)); showToast('Copied to clipboard'); }
+    catch (e) { showToast('Copy failed — select manually'); }
+  });
+</script>
+
+</body>
+</html>
